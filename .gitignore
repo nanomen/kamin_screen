@@ -3,3 +3,6 @@
 *.exe
 *.zip
 *.pdb
+
+!/downloads/Kamin.exe
+!/downloads/Kamin.zip

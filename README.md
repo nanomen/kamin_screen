@@ -2,7 +2,7 @@
 
 Полноэкранный камин с живым пламенем, искрами и потрескиванием дров. Огонь и стереозвук создаются в реальном времени. Программа работает без установки и интернета на Windows 10 и 11 (x64).
 
-**[Скачать Kamin.zip](https://github.com/nanomen/kamin_screen/releases/latest/download/Kamin.zip)** · [Скачать Kamin.exe](https://github.com/nanomen/kamin_screen/releases/latest/download/Kamin.exe) · [Видео со звуком, 12 секунд](https://github.com/nanomen/kamin_screen/releases/latest/download/Kamin-preview.mp4)
+**[Скачать Kamin.zip](https://github.com/nanomen/kamin_screen/raw/refs/heads/main/downloads/Kamin.zip)** · [Скачать Kamin.exe](https://github.com/nanomen/kamin_screen/raw/refs/heads/main/downloads/Kamin.exe) · [Видео со звуком, 12 секунд](https://github.com/nanomen/kamin_screen/raw/refs/heads/main/downloads/Kamin-preview.mp4)
 
 ![Кадр из программы с горящими поленьями в кирпичном камине](docs/kamin.jpg)
 
@@ -10,7 +10,7 @@
 
 Распакуйте `Kamin.zip` и дважды щёлкните по `Kamin.exe`. Если скачали EXE отдельно, просто откройте его. Камин сразу займёт весь экран. Щёлкните правой кнопкой мыши, чтобы открыть меню.
 
-Программа без цифровой подписи. Windows может показать предупреждение о неизвестном издателе. Для проверки загрузки в [релизе](https://github.com/nanomen/kamin_screen/releases/latest) есть файл `SHA256SUMS.txt`. Контрольную сумму архива можно получить в PowerShell командой `Get-FileHash .\Kamin.zip -Algorithm SHA256`.
+Программа без цифровой подписи. Windows может показать предупреждение о неизвестном издателе. Для проверки загрузки в папке `downloads` есть файл [SHA256SUMS.txt](downloads/SHA256SUMS.txt). Контрольную сумму архива можно получить в PowerShell командой `Get-FileHash .\Kamin.zip -Algorithm SHA256`.
 
 ## Управление
 
